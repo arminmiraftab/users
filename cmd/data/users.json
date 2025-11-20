@@ -1,0 +1,11 @@
+[
+  {
+    "id": 3,
+    "name": "Armin",
+    "email": "a@gmail.com",
+    "addresses": [
+      { "id": 11, "address": "Tehran" },
+      { "id": 12, "address": "Karaj" }
+    ]
+  }
+]
